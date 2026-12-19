@@ -1,0 +1,46 @@
+{
+  "release": "Muse Glimmer 1.5 30B Wokeler Audio V1.0",
+  "artifact": "stage1_pretrain AudioProjectorV3 + AuxHeadsV3",
+  "repo_huggingface": "wokler/Muse-Glimmer-1.5-30B-Wokeler-Audio-V1.0",
+  "repo_github": "woklerx/muse-glimmer-1.5-30b-wokeler-audio-v1.0",
+  "files": {
+    "projector_pretrain.pt": {
+      "size_bytes": 293742574,
+      "sha256_prefix": "c9c9c487621e0293..."
+    },
+    "aux_pretrain.pt": {
+      "size_bytes": 9005597,
+      "sha256_prefix": "c1d9143a09442013..."
+    },
+    "aux_labels.json": {
+      "size_bytes": 1498,
+      "sha256_prefix": "e8c26943530271d6..."
+    }
+  },
+  "total_weight_bytes": 302748171,
+  "target_llm": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+  "target_hidden_size": 6656,
+  "frozen_encoders": [
+    "openai/whisper-large-v3",
+    "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "microsoft/wavlm-base-plus"
+  ],
+  "benchmarks": {
+    "voice_gender": "17/17 (100.0%)",
+    "unseen_speaker_2way_id": "97/100 (97.0%)",
+    "unseen_speaker_3way_id": "92/100 (92.0%)",
+    "unseen_speaker_verification": "90.5% @ cosine threshold 0.68",
+    "sfx_esc50": "31/35 (88.6%)",
+    "music_genre_gtzan": "27/35 (77.1%)",
+    "speech_emotion_8class": "24/40 (60.0%)",
+    "adult_vocal_tags_any_hit": "16/20 (80.0%), micro-F1 0.636"
+  },
+  "speed_rtx_5090": {
+    "clip_5s_ms_median": 54.5,
+    "clip_5s_realtime": "91.8x",
+    "clip_79_1s_ms_median": 330.8,
+    "clip_79_1s_realtime": "239.1x",
+    "peak_vram_gb": 2.31,
+    "llm_quality_drop_pct": 0.0
+  }
+}
