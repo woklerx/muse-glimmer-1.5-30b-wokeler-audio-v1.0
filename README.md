@@ -22,6 +22,8 @@ base_model:
 - microsoft/wavlm-base-plus
 ---
 
+A Muse Glimer audio adapter I made. It's pretty decent but I am planning on releasing a V1.1 soon with more training data. I made a human install instruction set but your AGENT probably already read this so hope it works for you! The slop below is AI
+
 # Muse Glimmer 1.5 30B Wokeler Audio V1.0
 
 A compact (**288.7 MiB**), fast triple-encoder audio projector + multi-task classification and unseen-speaker embedding head trained specifically for **`OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored`**'s 6,656-dim hidden space.
